@@ -777,37 +777,79 @@
     }
 
     .team-box {
-      background: linear-gradient(135deg, rgba(15, 118, 110, 0.08), rgba(217, 119, 6, 0.09));
-      border: 1px solid rgba(15, 118, 110, 0.28);
+      background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(217, 119, 6, 0.14));
+      border: 1.5px solid rgba(217, 119, 6, 0.45);
       border-radius: 14px;
-      padding: 12px 14px;
+      padding: 14px 14px 12px;
       margin-bottom: 16px;
       text-align: center;
     }
 
+    .creator-spotlight {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: #fef3c7;
+      border: 2px solid #f59e0b;
+      border-radius: 14px;
+      padding: 8px 18px;
+      font-size: 1.08rem;
+      font-weight: 900;
+      box-shadow: 0 8px 20px rgba(15, 118, 110, 0.25);
+      margin-bottom: 10px;
+    }
+
+    .creator-spotlight .creator-name {
+      color: #fde047;
+      font-size: 1.18rem;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
     .team-box-title {
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--accent-amber);
-      margin-bottom: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(168, 128, 76, 0.35);
     }
 
     .team-members {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .member-chip {
-      background: #fff;
-      border: 1px solid rgba(15, 118, 110, 0.3);
-      color: var(--accent-teal);
-      font-weight: 800;
-      font-size: 0.86rem;
-      padding: 5px 12px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      color: var(--ink-dark);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 3px 10px;
       border-radius: 999px;
-      box-shadow: 0 2px 6px rgba(15, 118, 110, 0.08);
+    }
+
+    .member-chip.lead {
+      border-color: rgba(217, 119, 6, 0.55);
+      background: #fffbeb;
+      color: #b45309;
+      font-weight: 900;
+    }
+
+    .brand-creator-pill {
+      display: inline-block;
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      color: #92400e;
+      border: 1px solid rgba(217, 119, 6, 0.55);
+      font-weight: 900;
+      font-size: 0.73rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
     }
 
     .login-field {
@@ -1312,7 +1354,7 @@
         <span class="brand-badge">التقنية الرقمية 1</span>
         <div>
           <div class="brand-title">الوحدة 1: أساسيات علم أجهزة الحاسب</div>
-          <div class="brand-sub">كتاب ورقي تفاعلي ثلاثي الأبعاد — المنهج السعودي الثانوي</div>
+          <div class="brand-sub">كتاب ورقي تفاعلي ثلاثي الأبعاد — المنهج السعودي الثانوي <span class="brand-creator-pill">✨ تصميم وبرمجة: إياد تامر</span></div>
         </div>
       </div>
 
@@ -1379,10 +1421,13 @@
       </div>
 
       <div class="team-box">
-        <div class="team-box-title">✨ صُنع بواسطة: إياد تامر ✨</div>
-        <div style="font-size:0.78rem;font-weight:700;color:var(--ink-muted);margin-bottom:6px">فريق العمل: إياد تامر و أحمد علاء و عبدالله مجاهد</div>
+        <div class="creator-spotlight">
+          <span>👑 صُنع بواسطة:</span>
+          <span class="creator-name">إياد تامر</span>
+        </div>
+        <div class="team-box-title">فريق العمل: إياد تامر و أحمد علاء و عبدالله مجاهد</div>
         <div class="team-members">
-          <span class="member-chip">إياد تامر</span>
+          <span class="member-chip lead">★ إياد تامر</span>
           <span class="member-chip">أحمد علاء</span>
           <span class="member-chip">عبدالله مجاهد</span>
         </div>
@@ -1440,8 +1485,9 @@
       </div>
       <div class="badges-grid" id="passport-badges-grid"></div>
       <div class="passport-footer">
-        <div style="font-size:0.8rem;font-weight:700;color:var(--ink-muted)">
-          صُنع بواسطة: إياد تامر | فريق العمل: إياد تامر و أحمد علاء و عبدالله مجاهد — التقنية الرقمية 1
+        <div>
+          <div style="font-size:0.94rem;font-weight:900;color:var(--accent-teal)">👑 صُنع بواسطة: إياد تامر</div>
+          <div style="font-size:0.78rem;font-weight:700;color:var(--ink-muted)">فريق العمل: إياد تامر و أحمد علاء و عبدالله مجاهد — التقنية الرقمية 1</div>
         </div>
         <div style="display:flex;gap:8px" class="no-print">
           <button type="button" class="lab-btn" id="reset-progress-btn">🔄 إعادة ضبط التقدم</button>
